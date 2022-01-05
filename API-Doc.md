@@ -2416,7 +2416,8 @@ POST http://localhost:4000/tai_shang_world_generator/api/v1/mint?coupon_id=afbf7
 {
     "block_number": 22793130,
     "rule": "RuleA",
-    "source": "a_block"
+    "source": "a_block",
+    "description": "balabala..."
 }
 ```
 
@@ -2451,7 +2452,7 @@ POST http://localhost:4000/tai_shang_world_generator/api/v1/mint?coupon_id=afbf7
 
 **例如：**
 
-GET http://124.251.110.212:4001/tai_shang_world_generator/api/v1/get_last_block_num
+GET https://map.noncegeek.com/tai_shang_world_generator/api/v1/get_last_block_num
 
 返回内容：
 
