@@ -1,1 +1,6 @@
-Welcome to the tai-shang-world-generator wiki!
+tai-shang-world-generate `Money Pool`:
+
+```
+used/free
+0/6000 RMB
+```
