@@ -12,7 +12,7 @@ for tai-shang-world-generator:
 
 - add API @kenspirit `200`
 
-- slide in english `200` @msfew
+- slide in english @msfew `200` 
 
 extra:
 
