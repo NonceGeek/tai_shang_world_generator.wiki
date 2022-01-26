@@ -16,6 +16,6 @@ for tai-shang-world-generator:
 
 extra:
 
-- livebook(elixir) for blockchain `300` @kenspirit
+- livebook(elixir) for blockchain @kenspirit `300` 
 
   https://github.com/leeduckgo/ethereumex_livebook/pull/2
