@@ -2,9 +2,20 @@ tai-shang-world-generate `Money Pool`:
 
 ```
 used/free
-200/6000 RMB
+630/6000 RMB
 ```
+for tai-shang-world-generator:
 
-- add API @atlas-comstock
+- add API @atlas-comstock `200`
 
   https://github.com/WeLightProject/tai-shang-world-generator/pulls?q=is%3Apr+is%3Aclosed
+
+- add API @kenspirit `200`
+
+- slide in english `200` @msfew
+
+extra:
+
+- livebook(elixir) for blockchain `300` @kenspirit
+
+  https://github.com/leeduckgo/ethereumex_livebook/pull/2
