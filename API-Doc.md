@@ -4,6 +4,8 @@
 
 ### /tai_shang_world_generator/api/v1/load_character?chain_name=Moonbeam&contract_addr=0xabc&token_id=1
 
+// TODO
+
 接口定义：加载`NFT`为游戏角色
 
 返回值：
