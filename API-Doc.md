@@ -2,6 +2,34 @@
 
 ## API
 
+### /tai_shang_world_generator/api/v1/load_character?chain_name=Moonbeam&contract_addr=0xabc&token_id=1
+
+接口定义：加载`NFT`为游戏角色
+
+返回值：
+```json
+{
+"error_code": 0,
+"error_msg": "success",
+"result": {
+"character_info": {
+"badges": [
+"noncegeeker",
+"artist"
+],
+"elements": {
+"fifth": 1,
+"first": 1,
+"fourth": 1,
+"second": 1,
+"sixth": 1,
+"third": 1
+}
+}
+}
+}
+```
+
 ### /tai_shang_world_generator/api/v1/gen_map
 
 接口定义：生成随机地图数据
