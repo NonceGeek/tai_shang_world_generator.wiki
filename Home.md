@@ -1,4 +1,4 @@
-tai-shang-world-generate `Money Pool`:
+tai-shang-world-generator `Money Pool`:
 
 ```
 used/free
