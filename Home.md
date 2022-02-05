@@ -2,7 +2,7 @@ tai-shang-world-generate `Money Pool`:
 
 ```
 used/free
-630/6000 RMB
+2050/6000 RMB
 ```
 for tai-shang-world-generator:
 
@@ -14,8 +14,20 @@ for tai-shang-world-generator:
 
 - slide in english @msfew `200` 
 
+- add and load Character(front-end) `300`
+
+  https://github.com/WeLightProject/tai_shang_world_generator/issues/48
+
+- add and load Character(back-end) `200` 
+
+  https://github.com/WeLightProject/tai_shang_world_generator/issues/52
+
 extra:
 
 - livebook(elixir) for blockchain @kenspirit `300` 
 
   https://github.com/leeduckgo/ethereumex_livebook/pull/2
+
+- syncer docs & demo `650`
+
+  https://github.com/WeLightProject/Web3-dApp-Camp/discussions/33
