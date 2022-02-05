@@ -2,7 +2,7 @@ tai-shang-world-generator `Money Pool`:
 
 ```
 used/free
-2050/6000 RMB
+2550/6000 RMB
 ```
 for tai-shang-world-generator:
 
@@ -31,3 +31,7 @@ extra:
 - syncer docs & demo `650`
 
   https://github.com/WeLightProject/Web3-dApp-Camp/discussions/33
+
+- LOGO 设计 `500`
+
+  https://github.com/WeLightProject/tai-shang-projects/issues/1
