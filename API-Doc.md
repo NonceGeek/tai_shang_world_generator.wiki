@@ -11,24 +11,24 @@
 返回值：
 ```json
 {
-"error_code": 0,
-"error_msg": "success",
-"result": {
-"character_info": {
-"badges": [
-"noncegeeker",
-"artist"
-],
-"elements": {
-"fifth": 1,
-"first": 1,
-"fourth": 1,
-"second": 1,
-"sixth": 1,
-"third": 1
-}
-}
-}
+	"error_code": 0,
+	"error_msg": "success",
+	"result": {
+		"character_info": {
+			"badges": [
+				"noncegeeker",
+				"artist"
+			],
+			"elements": {
+				"fifth": 1,
+				"first": 1,
+				"fourth": 1,
+				"second": 1,
+				"sixth": 1,
+				"third": 1
+			}
+		}
+	}
 }
 ```
 
