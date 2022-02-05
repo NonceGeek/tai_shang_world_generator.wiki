@@ -8,7 +8,7 @@ for tai-shang-world-generator:
 
 - add API @atlas-comstock `200`
 
-  https://github.com/WeLightProject/tai-shang-world-generator/pulls?q=is%3Apr+is%3Aclosed
+  https://github.com/WeLightProject/tai_shang_world_generator/pull/39
 
 - add API @kenspirit `200`
 
