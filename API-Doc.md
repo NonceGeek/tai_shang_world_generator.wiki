@@ -2,7 +2,11 @@
 
 ## API
 
-### /tai_shang_world_generator/api/v1/load_character
+### http://localhost:4000/tai_shang_world_generator/api/v1/character/get_info
+
+接口定义：拿到`character`相关信息
+
+### /character/tai_shang_world_generator/api/v1/load_character
 
 接口定义：加载`NFT`为游戏角色
 
