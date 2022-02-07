@@ -2,7 +2,7 @@ tai-shang-world-generator `Money Pool`:
 
 ```
 used/free
-2550/6000 RMB
+3550/6000 RMB
 ```
 for tai-shang-world-generator:
 
@@ -25,6 +25,10 @@ for tai-shang-world-generator:
 - fix front-end bugs `200` @zhangying-code
 
   https://github.com/WeLightProject/tai_shang_world_generator/pull/69
+
+- video& introduction `800` @leeduckgo
+
+  https://showcase.ethglobal.com/roadtoweb3/taishangworldgenerator
 
 extra:
 
