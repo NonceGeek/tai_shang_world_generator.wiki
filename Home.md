@@ -22,6 +22,10 @@ for tai-shang-world-generator:
 
   https://github.com/WeLightProject/tai_shang_world_generator/issues/52
 
+- fix front-end bugs `200` @zhangying-code
+
+  https://github.com/WeLightProject/tai_shang_world_generator/pull/69
+
 extra:
 
 - livebook(elixir) for blockchain @kenspirit `300` 
@@ -32,6 +36,6 @@ extra:
 
   https://github.com/WeLightProject/Web3-dApp-Camp/discussions/33
 
-- LOGO 设计 `500`
+- LOGO design `500`
 
   https://github.com/WeLightProject/tai-shang-projects/issues/1
