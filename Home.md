@@ -44,3 +44,11 @@ extra:
 - LOGO design `500`
 
   https://github.com/WeLightProject/tai-shang-projects/issues/1
+
+- Loogie Article `500`
+  
+  https://github.com/WeLightProject/Web3-dApp-Camp/issues/37
+
+- add badge to head `100`
+
+  https://github.com/WeLightProject/tai_shang_world_generator/issues/77
