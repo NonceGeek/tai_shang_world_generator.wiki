@@ -2,7 +2,8 @@ tai-shang-world-generator `Money Pool`:
 
 ```
 used/free
-3550/6000 RMB
+3550/(6000+30000) RMB
+
 ```
 for tai-shang-world-generator:
 
